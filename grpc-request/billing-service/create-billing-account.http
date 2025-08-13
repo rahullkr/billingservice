@@ -1,0 +1,19 @@
+# proto ./billing-service/src/main/proto/billing_services.proto
+
+# @host = localhost:9001
+
+# GRPC {{host}}/billing.BillingServices/CreateBillingAccount
+
+# {
+#     "patientId": "12345",
+#     "name": "Rahul",
+#     "email": "hah@exampe.com"
+# }
+
+
+GRPC localhost:9001/BillingServices/CreateBillingAccount
+{   
+    "patientId": "12345",
+    "name": "Rahul",
+    "email": "rahul@gmail.com"
+}
